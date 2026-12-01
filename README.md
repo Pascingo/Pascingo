@@ -25,5 +25,5 @@ I bridge business communication and applied machine learning—building reproduc
 ---
 
 #### 📫 Connect
-* **LinkedIn:** [Dein-LinkedIn-Link]
-* **Languages:** German (Native), French (Fluent), English (Fluent)
+* **LinkedIn:** [[www.linkedin.com/pascal](https://ch.linkedin.com/in/pascal-ingold)]
+* **Languages:** German (Native), French (Fluent), English (Fluent), Italian (Basics), Spanish (Basics)
