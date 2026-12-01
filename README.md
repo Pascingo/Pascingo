@@ -1,9 +1,9 @@
 ### Hi, I'm Pascal 👋
 
-**MSc Student in Applied Information & Data Science (HSLU)** | **Data Science, Analytics & AI Engineering**  
+**MSc Student in Data Science and AI (HSLU)** | **Data Science, Analytics & AI Engineering**  
 Based in Switzerland 🇨🇭
 
-I bridge business communication and applied machine learning—building reproducible data pipelines, NLP & RAG systems, and decision-ready analytics. Currently working on my Master's thesis in biomedical relation extraction (LLMs, BioBERT & Neo4j Knowledge Graphs).
+I bridge business communication and applied machine learning—building reproducible data pipelines, NLP & RAG systems, and decision-ready analytics. Currently working on my Master's thesis in biomedical relation extraction (LLMs, PubmedBERT, SQL).
 
 ---
 
